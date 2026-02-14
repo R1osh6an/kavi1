@@ -64,7 +64,6 @@ box-shadow:0 10px 20px rgba(255,77,109,.4);
 position:absolute;
 background:#2f2f2f;
 color:#fff;
-bottom:15px 
 }
 .sad{margin-bottom:12px}
 .face{font-size:2.5rem}
@@ -115,36 +114,3 @@ to{transform:translateY(-110vh) scale(1.4)}
   object-fit:contain;
   border-radius:14px;
 }
-.card img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-.tap-screen{
-position:fixed;
-inset:0;
-display:flex;
-align-items:center;
-justify-content:center;
-background:linear-gradient(135deg,#ff758c,#ff7eb3);
-color:white;
-font-size:28px;
-z-index:999;
-}
-.intro-full{
-position:fixed;
-top:0;
-left:0;
-width:100vw;
-height:100vh;
-z-index:999;
-background:black;
-overflow:hidden;
-}
-
-.intro-video{
-width:100%;
-height:100%;
-object-fit:cover;
-}
-
