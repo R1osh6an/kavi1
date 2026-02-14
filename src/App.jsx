@@ -241,14 +241,7 @@ If I speak honestly, it comes from the deepest part of me:
 I love you.
 I love you to the very core of who I am. ❤️
 
-Not a passing feeling.
-Not a temporary emotion.
-But something sincere, calm, and true — the kind that wishes to stand beside you, support you, laugh with you, and grow with you. 🌸
-
-You’re not just special…
-You’re rare.
-You’re the kind of person people thank life for meeting.
-My angel in human form. 😇`}
+`}
               speed={65}
               onDone={() => {
                 setGiftDone(true);
@@ -267,14 +260,7 @@ If I speak honestly, it comes from the deepest part of me:
 I love you.
 I love you to the very core of who I am. ❤️
 
-Not a passing feeling.
-Not a temporary emotion.
-But something sincere, calm, and true — the kind that wishes to stand beside you, support you, laugh with you, and grow with you. 🌸
 
-You’re not just special…
-You’re rare.
-You’re the kind of person people thank life for meeting.
-My angel in human form. 😇
             </div>
           )}
 
